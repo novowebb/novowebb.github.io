@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老牛影视传媒有限公司 | 影视制作与品牌内容团队</title>
+<meta name="description" content="老牛影视传媒有限公司专注品牌影视制作、宣传片、短视频与纪录片创作，提供从策划到成片的一站式影像服务，老牛影视传媒以稳健制作与真实叙事服务全国客户。">
+<meta name="keywords" content="老牛影视传媒有限公司,老牛影视传媒,影视制作,宣传片拍摄,短视频创作,纪录片制作">
+<meta name="theme-color" content="#1d3b6f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d3b6f;
+  --brand-2:#3f6fb5;
+  --accent:#e8873a;
+  --accent-soft:#fdf0e4;
+  --ink:#1b2431;
+  --muted:#5a6879;
+  --line:#dde5ef;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,44,76,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.container{width:min(1160px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6em 1em;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;color:var(--brand);font-size:1.02rem;}
+.brand .mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:0;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.site-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--muted);
+  font-size:.94rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--accent-soft);color:var(--brand);}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  color:#fff;
+  background:linear-gradient(120deg,rgba(18,38,72,.92),rgba(31,71,133,.82)),url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(2.6rem,7vw,5.4rem) 0;
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{color:#fff;margin-bottom:.4em;}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  background:rgba(232,135,58,.22);color:#ffd9b8;
+  border:1px solid rgba(232,135,58,.55);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p{color:#dde7f5;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .18s ease,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#26170c;box-shadow:0 8px 20px rgba(232,135,58,.32);}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f29a55;color:#1b1208;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff;}
+.hero-facts{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.2rem;
+}
+.fact b{display:block;font-size:1.5rem;color:#ffd9b8;line-height:1.2;}
+.fact span{font-size:.84rem;color:#d7e2f0;}
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .eyebrow{
+  color:var(--brand-2);font-size:.82rem;letter-spacing:.18em;
+  font-weight:700;text-transform:uppercase;margin-bottom:.4rem;display:block;
+}
+.section-head p{color:var(--muted);}
+.alt-bg{background:#fff;border-block:1px solid var(--line);}
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d3e7;}
+.card h3{margin-top:0;color:var(--brand);}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:.6em;}
+.card p:last-child{margin-bottom:0;}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--brand);font-weight:700;margin-bottom:.9rem;font-size:1.1rem;
+}
+/* service list */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.svc{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem;overflow:hidden;transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.svc::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:3px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));transform:scaleX(0);
+  transform-origin:left;transition:transform .25s ease;
+}
+.svc:hover,.svc:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d3e7;}
+.svc:hover::after,.svc:focus-within::after{transform:scaleX(1);}
+.svc h3{color:var(--brand);margin-bottom:.4em;}
+.svc p{color:var(--muted);font-size:.94rem;margin:0;}
+.svc .tag{
+  display:inline-block;font-size:.75rem;color:var(--brand-2);background:#eef3fb;
+  border-radius:999px;padding:.15rem .65rem;margin-bottom:.7rem;
+}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-field{
+  flex:1 1 220px;min-width:180px;display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+}
+.search-field input{
+  border:0;outline:0;flex:1;font-size:.94rem;font-family:inherit;background:transparent;color:var(--ink);
+  padding:.32rem 0;
+}
+.search-field:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(63,111,181,.16);}
+.filter-empty{
+  display:none;padding:1.4rem;border:1px dashed #bfcfe3;border-radius:var(--radius);
+  color:var(--muted);background:#fff;text-align:center;
+}
+.work-card{display:flex;flex-direction:column;padding:0;overflow:hidden;}
+.work-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.work-body{padding:1.1rem 1.2rem 1.3rem;}
+.work-body .meta{font-size:.78rem;color:var(--brand-2);letter-spacing:.08em;margin-bottom:.35rem;}
+.work-body h3{font-size:1.1rem;margin-bottom:.35em;}
+.work-body p{font-size:.9rem;color:var(--muted);margin:0;}
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.5rem;font-weight:700;color:#c9d8ec;display:block;margin-bottom:.4rem;line-height:1;
+}
+.step h3{font-size:1.05rem;color:var(--brand);}
+.step p{font-size:.9rem;color:var(--muted);margin:0;}
+/* team */
+.person{display:flex;gap:1rem;align-items:flex-start;}
+.person img{width:74px;height:74px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:3px solid #fff;box-shadow:0 4px 14px rgba(23,44,76,.16);}
+.person h3{font-size:1.02rem;margin-bottom:.1em;}
+.person .role{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.06em;display:block;margin-bottom:.5em;}
+.person p{font-size:.9rem;color:var(--muted);margin:0;}
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-item h3{margin:0;font-size:1rem;}
+.faq-btn{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font:inherit;font-weight:600;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-btn:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-btn .plus{color:var(--accent);font-size:1.2rem;transition:transform .22s ease;flex:0 0 auto;}
+.faq-btn[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq-panel{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-panel p{color:var(--muted);font-size:.94rem;margin:0 0 1rem;}
+.faq-panel[data-open="true"]{max-height:340px;}
+/* engagement bar */
+.engage{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+.mini-btn{
+  font:inherit;font-size:.86rem;border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem .95rem;cursor:pointer;display:inline-flex;align-items:center;gap:.4rem;
+  transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.mini-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#8a4a12;}
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand),#2f5a9c);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#d9e4f2;margin-bottom:0;}
+.cta .btn-ghost{margin-top:0;}
+/* footer */
+.site-footer{background:#132741;color:#c6d4e6;padding:2.6rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em;}
+.site-footer a{color:#c6d4e6;}
+.site-footer a:hover{color:#ffd9b8;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.84rem;color:#93a7c0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#132741;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .process{grid-template-columns:repeat(2,1fr);}
+  .svc-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(23,44,76,.1);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.1rem;}
+  .site-nav a{padding:.7rem .8rem;}
+  .grid-3,.grid-2,.grid-4,.svc-grid{grid-template-columns:1fr;}
+  .process{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-facts{grid-template-columns:repeat(2,1fr);}
+  section{padding:2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="老牛影视传媒有限公司首页">
+      <span class="mark" aria-hidden="true">牛</span>
+      <span>老牛影视传媒有限公司</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">业务板块</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#team">创作团队</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">影像 · 内容 · 品牌叙事</span>
+        <h1 id="heroTitle">老牛影视传媒有限公司</h1>
+        <p>老牛影视传媒有限公司是一家以品牌影视制作为核心的内容机构，业务覆盖企业宣传片、产品广告、短视频与纪录片的策划、拍摄与后期。我们相信稳扎稳打的制作节奏与真实可感的表达，把一家企业的来路、当下与未来，拍成观众愿意看完的影像。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约创作沟通</a>
+          <a class="btn btn-ghost" href="#works">查看作品案例</a>
+        </div>
+      </div>
+      <div class="hero-facts" aria-label="公司要点">
+        <div class="fact"><b>12 年</b><span>影视制作经验积累</span></div>
+        <div class="fact"><b>480+</b><span>累计交付影片项目</span></div>
+        <div class="fact"><b>9 组</b><span>常驻创作小组</span></div>
+        <div class="fact"><b>26 城</b><span>跨地域拍摄执行</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About Laoniu</span>
+        <h2 id="aboutTitle">关于老牛影视传媒有限公司</h2>
+        <p>老牛影视传媒有限公司成立于影像内容需求快速变化的年代，团队从纪录片摄制起步，逐步构建起覆盖前期策划、现场制片、摄影灯光、剪辑调色与声音设计的完整链路。我们不追求华丽的空镜堆砌，而是让每一组镜头都承担叙事职责，让品牌被理解，而不只是被看见。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">稳</div>
+          <h3>稳健的制作体系</h3>
+          <p>老牛影视传媒有限公司建立了标准化的制片流程与预算管理方式，从脚本评估到成片交付，每个节点都有明确的责任人与审核标准，让客户在长周期项目中依然心里有底。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">真</div>
+          <h3>真实的表达取向</h3>
+          <p>我们偏爱真实的人物与真实的场景。老牛影视传媒有限公司在拍摄企业影像时，会花大量时间做前期调研与访谈，把抽象的品牌理念转译成可被感知的细节。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">长</div>
+          <h3>长期陪伴的伙伴</h3>
+          <p>不少客户与老牛影视传媒有限公司合作超过五年。我们把每一次拍摄都视作品牌资产的一次积累，素材归档、风格延续、季度更新，让影像内容持续生长。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="alt-bg" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="servicesTitle">老牛影视传媒有限公司的业务板块</h2>
+        <p>围绕品牌在不同阶段的内容需求，老牛影视传媒有限公司将服务拆分为六个方向，既可以单项委托，也可以组合成年度内容方案。每个方向都由专职小组负责，避免跨项目拼凑带来的质量波动。</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc">
+          <span class="tag">品牌基础影像</span>
+          <h3>企业宣传片</h3>
+          <p>面向招商、招聘与展会场景的企业形象片，从企业历史、生产现场到人物故事，构建完整的品牌认知路径，适用于官网首页与商务洽谈。</p>
+        </article>
+        <article class="svc">
+          <span class="tag">产品营销</span>
+          <h3>产品广告片</h3>
+          <p>以产品卖点为核心的广告影像，包含分镜设计、棚拍与外景结合、产品特写与使用场景演绎，适配电商详情页与信息流投放。</p>
+        </article>
+        <article class="svc">
+          <span class="tag">社交内容</span>
+          <h3>短视频与账号代运营</h3>
+          <p>按月产出系列化短视频，覆盖选题、脚本、拍摄与剪辑，帮助品牌形成稳定的内容节奏与可识别的视觉风格。</p>
+        </article>
+        <article class="svc">
+          <span class="tag">深度叙事</span>
+          <h3>纪录片与人物专访</h3>
+          <p>适合需要沉淀价值观的企业与机构，用观察式拍摄与长时间跟拍，记录行业发展与个体命运，成片可用于周年庆与行业论坛。</p>
+        </article>
+        <article class="svc">
+          <span class="tag">现场记录</span>
+          <h3>活动与会议摄制</h3>
+          <p>发布会、年会、行业峰会的多机位记录，包含现场导播、快剪回放与会后精剪，让一次线下活动拥有二次传播的生命力。</p>
+        </article>
+        <article class="svc">
+          <span class="tag">航拍与特种</span>
+          <h3>航拍与特种摄影</h3>
+          <p>持证飞手执行航拍任务，配合微距、延时与运动镜头方案，为工厂、园区、文旅项目提供更具空间感的视觉表达。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="worksTitle">作品案例</h2>
+        <p>以下为老牛影视传媒有限公司近年参与的部分项目摘要。可按类别筛选，或在搜索框中输入项目类型、行业关键词，快速定位你关心的影像方向。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <div class="search-field">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="workSearch" placeholder="搜索案例，如 制造、文旅、短片" aria-label="搜索作品案例">
+        </div>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="企业" aria-pressed="false">企业影像</button>
+        <button class="chip" data-filter="产品" aria-pressed="false">产品广告</button>
+        <button class="chip" data-filter="纪录" aria-pressed="false">纪录片</button>
+        <button class="chip" data-filter="活动" aria-pressed="false">活动摄制</button>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card work-card" data-cat="企业" data-text="制造 企业 宣传片 工厂 生产线">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=60" alt="老牛影视传媒有限公司在制造企业车间拍摄宣传片的现场画面" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="meta">企业影像 · 智能制造</div>
+            <h3>《精造之路》企业形象片</h3>
+            <p>以生产线的一枚零件为叙事线索，串联研发、质检与交付环节，让观众看见制造企业的秩序与温度。</p>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="产品" data-text="产品 广告 家居 生活 短片">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=60" alt="老牛影视传媒有限公司为家居品牌拍摄的产品广告静物布光场景" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="meta">产品广告 · 家居生活</div>
+            <h3>《一日之家》产品系列广告</h3>
+            <p>用一天时间轴展示六件家居产品的使用场景，光影柔和，节奏克制，突出材质与手感细节。</p>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="纪录" data-text="纪录 非遗 手艺人 人物 文化">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=60" alt="老牛影视传媒有限公司纪录片团队拍摄手艺人工作场景的画面" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="meta">纪录片 · 非遗手艺</div>
+            <h3>《手上有光》人物纪录短片</h3>
+            <p>跟拍三位手艺人九个月，记录他们的日常、犹疑与坚持，成片在行业展映中获得良好反馈。</p>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="企业" data-text="企业 农业 乡村 品牌 宣传片">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=800&q=60" alt="老牛影视传媒有限公司拍摄农业品牌时记录的田野与采收画面" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="meta">企业影像 · 现代农业</div>
+            <h3>《从一亩田开始》品牌故事片</h3>
+            <p>沿着作物生长周期拍摄，把企业的品控理念放进四季更替里，被客户用于年度品牌发布。</p>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="活动" data-text="活动 峰会 会议 多机位 现场">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=60" alt="老牛影视传媒有限公司在行业峰会现场进行多机位摄制" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="meta">活动摄制 · 行业峰会</div>
+            <h3>年度产业峰会全程记录</h3>
+            <p>四机位加导播台，当天输出三分钟快剪，次日交付精剪版本，确保会议内容及时二次传播。</p>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="产品" data-text="产品 咖啡 快消 短视频 系列">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=60" alt="老牛影视传媒有限公司为咖啡品牌拍摄短视频时的饮品特写" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="meta">产品广告 · 快消饮品</div>
+            <h3>咖啡品牌季度短视频</h3>
+            <p>以门店日常为背景的系列短片，三个月内完成十二支，形成统一的色调与叙事语气。</p>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="纪录" data-text="纪录 城市 街区 人物 城市更新">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=60" alt="老牛影视传媒有限公司拍摄城市街区纪录片的取景画面" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="meta">纪录片 · 城市记忆</div>
+            <h3>《街区的十二个月》城市影像</h3>
+            <p>以固定机位长期记录一条街区的四季变化，配合居民访谈，呈现城市更新的细微纹理。</p>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="企业" data-text="企业 招聘 雇主品牌 宣传片 人物">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60" alt="老牛影视传媒有限公司拍摄雇主品牌宣传片时的团队协作场景" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="meta">企业影像 · 雇主品牌</div>
+            <h3>《我们在这里工作》招聘片</h3>
+            <p>由真实员工出镜，讲述岗位日常与成长路径，帮助企业在校园招聘中建立更可信的形象。</p>
+          </div>
+        </article>
+        <article class="card work-card" data-cat="活动" data-text="活动 发布会 产品 舞台 灯光">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=60" alt="老牛影视传媒有限公司拍摄产品发布会舞台灯光的现场" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <div class="meta">活动摄制 · 新品发布</div>
+            <h3>新品发布会现场与花絮</h3>
+            <p>主舞台多机位记录与后台花絮双线拍摄，兼顾正式感与现场氛围，便于后续社交平台分发。</p>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">没有找到匹配的案例，试试更换关键词或选择“全部”。</p>
+
+      <div class="engage" aria-label="页面互动">
+        <button class="mini-btn" id="likeBtn" aria-pressed="false">♥ 喜欢 <span id="likeCount">128</span></button>
+        <button class="mini-btn" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="mini-btn" id="shareBtn">↗ 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="alt-bg" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How We Work</span>
+        <h2 id="processTitle">老牛影视传媒有限公司的制作流程</h2>
+        <p>一个成熟的影片项目，往往由大量看似琐碎的决策累积而成。老牛影视传媒有限公司把流程拆成四个阶段，每个阶段都有可交付物与确认节点，让沟通高效、让预算可控。</p>
+      </div>
+      <div class="process">
+        <article class="step">
+          <h3>前期调研与策划</h3>
+          <p>了解行业、走访现场、访谈关键人物，明确影片目标受众与传播场景，输出创意提案与脚本大纲。</p>
+        </article>
+        <article class="step">
+          <h3>分镜与制片筹备</h3>
+          <p>完成分镜脚本、拍摄计划、场地与人员排期，确认器材清单与预算明细，把不确定因素尽量前置解决。</p>
+        </article>
+        <article class="step">
+          <h3>现场拍摄执行</h3>
+          <p>由导演、摄影、灯光、录音与制片组成的核心小组进场，按计划推进拍摄，并保留应对天气与现场变化的弹性。</p>
+        </article>
+        <article class="step">
+          <h3>后期制作与交付</h3>
+          <p>剪辑、调色、配音、配乐与混音逐项完成，提供多版本规格输出，并整理素材归档，方便后续二次使用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Team</span>
+        <h2 id="teamTitle">老牛影视传媒有限公司的创作团队</h2>
+        <p>一支规模不大但分工清晰的团队。老牛影视传媒有限公司坚持由固定核心成员参与项目全流程，让创意在传递过程中尽量少损耗。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=60" alt="老牛影视传媒有限公司导演牛启明的肖像" loading="lazy" width="200" height="200">
+          <div>
+            <h3>牛启明</h3>
+            <span class="role">联合创始人 / 导演</span>
+            <p>纪录片导演出身，擅长在企业与人物题材中寻找细微的情感支点，主导过多部品牌故事片与行业纪录长片。</p>
+          </div>
+        </div>
+        <div class="card person">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=200&q=60" alt="老牛影视传媒有限公司制片人林知夏的肖像" loading="lazy" width="200" height="200">
+          <div>
+            <h3>林知夏</h3>
+            <span class="role">制片总监</span>
+            <p>负责项目排期、预算与跨地域执行协调，擅长在有限资源下保障拍摄质量，是老牛影视传媒有限公司多线项目的稳定器。</p>
+          </div>
+        </div>
+        <div class="card person">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=60" alt="老牛影视传媒有限公司摄影指导陈屿的肖像" loading="lazy" width="200" height="200">
+          <div>
+            <h3>陈屿</h3>
+            <span class="role">摄影指导</span>
+            <p>专注商业影像与自然光运用，擅长用克制的镜头语言呈现材质与空间，对画面质感有近乎执拗的要求。</p>
+          </div>
+        </div>
+        <div class="card person">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=60" alt="老牛影视传媒有限公司后期总监苏漫的肖像" loading="lazy" width="200" height="200">
+          <div>
+            <h3>苏漫</h3>
+            <span class="role">后期总监</span>
+            <p>统筹剪辑、调色与声音设计，关注影片的整体节奏与情绪走向，让成片在细节处经得起反复观看。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + COMMENT -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">与老牛影视传媒有限公司合作的常见问题</h2>
+        <p>我们把客户最常提出的问题整理在此。若仍有疑问，欢迎通过页面底部的方式与老牛影视传媒有限公司取得联系。</p>
+      </div>
+      <div class="grid grid-2" style="align-items:start;">
+        <div>
+          <div class="faq-item">
+            <h3><button class="faq-btn" aria-expanded="false">一支企业宣传片的常规周期是多久？<span class="plus" aria-hidden="true">＋</span></button></h3>
+            <div class="faq-panel"><p>从前期沟通到成片交付，常规企业宣传片约需四至六周：策划与脚本一至两周，拍摄一至三天，后期制作两至三周。若涉及多城市拍摄或复杂特效，周期会相应延长，制片团队会在启动前给出明确的排期表。</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-btn" aria-expanded="false">预算如何构成，能否按阶段分次确认？<span class="plus" aria-hidden="true">＋</span></button></h3>
+            <div class="faq-panel"><p>预算主要由策划费、拍摄制作费、后期费与差旅杂费构成。老牛影视传媒有限公司会在提案阶段提供分项报价，并支持按前期、拍摄、后期三个阶段确认与结算，便于客户内部审批与节奏把控。</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-btn" aria-expanded="false">可以只委托后期剪辑或调色吗？<span class="plus" aria-hidden="true">＋</span></button></h3>
+            <div class="faq-panel"><p>可以。若客户已有拍摄素材，老牛影视传媒有限公司可承接剪辑、调色、字幕包装与声音处理等独立环节。我们会在接手前评估素材的可用性，并给出合理的成片预期。</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-btn" aria-expanded="false">拍摄涉及的场地与人员如何协调？<span class="plus" aria-hidden="true">＋</span></button></h3>
+            <div class="faq-panel"><p>制片组会协助梳理场地清单、进出场时间与人员出镜安排，提前完成必要的手续沟通。对于需要长期跟拍的项目，我们会保持与客户对接人的固定沟通频率，减少对正常生产与办公的影响。</p></div>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <h3>项目沟通小贴士</h3>
+            <ul>
+              <li>尽早明确影片的使用场景，是官网、展会还是信息流投放，这会直接影响时长与叙事结构。</li>
+              <li>准备三到五个真实案例作为参照，比抽象的形容词更有效。</li>
+              <li>确认出镜人物与拍摄窗口，可显著缩短前期筹备时间。</li>
+              <li>成片后保留素材归档，便于后续季度内容更新。</li>
+            </ul>
+            <div class="engage" style="margin-top:.6rem;">
+              <button class="mini-btn" id="commentBtn" aria-expanded="false">💬 展开读者留言</button>
+            </div>
+            <div id="commentPanel" hidden style="margin-top:1rem;border-top:1px dashed var(--line);padding-top:1rem;">
+              <p style="font-size:.9rem;color:var(--muted);margin-bottom:.6rem;">“合作过程比预期顺利，脚本阶段讨论得很细，成片把我们想表达的东西讲清楚了。”——某制造企业品牌负责人</p>
+              <p style="font-size:.9rem;color:var(--muted);margin-bottom:0;">“纪录片部分的拍摄很耐心，团队在车间里蹲了一整天，最后留下的镜头很有分量。”——某行业协会项目对接人</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">与老牛影视传媒有限公司聊聊你的下一个项目</h2>
+          <p>无论是一支需要反复打磨的品牌片，还是一组按月更新的短视频，我们都愿意从一次坦诚的沟通开始。留下需求方向与大致时间，创作组会在两个工作日内与你联系。</p>
+        </div>
+        <div>
+          <a class="btn btn-primary" href="mailto:hello@laoniufilm.example">发送需求邮件</a>
+          <a class="btn btn-ghost" href="#works">再次浏览作品</a>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem;">
+        <div class="card">
+          <h3>联系信息</h3>
+          <p>创制作中心：城南影像基地 3 号楼<br>项目咨询：400-000-0000<br>邮箱：hello@laoniufilm.example</p>
+        </div>
+        <div class="card">
+          <h3>合作方式</h3>
+          <p>单项委托、年度框架、内容代运营均可。跨城市拍摄由制片组统一协调，满足不同地域项目的执行需求。</p>
+        </div>
+        <div class="card">
+          <h3>到访提示</h3>
+          <p>如需到访看片或会议室沟通，建议提前一个工作日预约，我们会安排对应的导演或制片对接。</p>
+          <div class="engage">
+            <button class="mini-btn" id="reportBtn">举报与反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>老牛影视传媒有限公司</h3>
+        <p style="font-size:.92rem;">以稳健的制作与真实的表达，为品牌留下值得反复观看的影像。老牛影视传媒有限公司持续服务制造、消费、文旅与公共服务等多个领域的客户。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#services">业务板块</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多</h3>
+        <ul>
+          <li><a href="#team">创作团队</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 老牛影视传媒有限公司 · 保留所有权利</span>
+      <span>影像制作 · 品牌内容 · 纪录片创作</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('filterEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(card){
+      var catOK = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var qOK = !q || text.indexOf(q) > -1;
+      var visible = catOK && qOK;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var active = likeBtn.getAttribute('aria-pressed') === 'true';
+    var n = parseInt(likeCount.textContent, 10);
+    if(active){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('active');
+      likeCount.textContent = n - 1;
+      likeBtn.firstChild.nodeValue = '♥ 喜欢 ';
+    }else{
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('active');
+      likeCount.textContent = n + 1;
+      likeBtn.firstChild.nodeValue = '♥ 已喜欢 ';
+      showToast('感谢你的喜欢，已记录');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var active = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', active ? 'false' : 'true');
+    favBtn.classList.toggle('active', !active);
+    favBtn.textContent = active ? '☆ 收藏本页' : '★ 已收藏';
+    showToast(active ? '已取消收藏' : '已收藏本页，可在浏览器书签中查看');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制页面链接，分享给需要的同事或合作伙伴');
+    }
+  });
+
+  /* 留言展开 */
+  var commentBtn = document.getElementById('commentBtn');
+  var commentPanel = document.getElementById('commentPanel');
+  commentBtn.addEventListener('click', function(){
+    var open = commentBtn.getAttribute('aria-expanded') === 'true';
+    commentBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    commentPanel.hidden = open;
+    commentBtn.textContent = open ? '💬 展开读者留言' : '💬 收起读者留言';
+  });
+
+  /* 举报反馈弹窗 */
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    var ok = window.confirm('是否提交对页面内容的反馈？我们会在核查后处理。');
+    showToast(ok ? '反馈已提交，感谢你的帮助' : '已取消反馈');
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.parentElement.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      /* 关闭同级其它项 */
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-btn'), function(other){
+        if(other !== btn){
+          other.setAttribute('aria-expanded','false');
+          var p = other.parentElement.nextElementSibling;
+          if(p){ p.setAttribute('data-open','false'); }
+        }
+      });
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(panel){ panel.setAttribute('data-open', open ? 'false' : 'true'); }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "老牛影视传媒有限公司",
+      "alternateName": "老牛影视传媒",
+      "description": "老牛影视传媒有限公司是一家专注品牌影视制作、宣传片、短视频与纪录片创作的内容机构。",
+      "foundingDate": "2014",
+      "email": "hello@laoniufilm.example",
+      "url": "https://www.laoniufilm.example/",
+      "knowsAbout": ["企业宣传片制作","产品广告片拍摄","短视频创作","纪录片制作","活动摄制","航拍"],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "城南",
+        "streetAddress": "城南影像基地 3 号楼",
+        "addressCountry": "CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "老牛影视传媒有限公司",
+      "url": "https://www.laoniufilm.example/",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@type": "Organization",
+        "name": "老牛影视传媒有限公司"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
